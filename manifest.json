@@ -1,0 +1,11 @@
+{
+  "name": "Communication Log",
+  "short_name": "Comm Log",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fdfcfb",
+  "theme_color": "#fdfcfb",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
